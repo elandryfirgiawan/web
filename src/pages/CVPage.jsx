@@ -9,6 +9,7 @@ import ScrollToTopButton from '@/components/ScrollToTopButton.jsx';
 import CVTemplate from '@/components/CVTemplate.jsx';
 import { cvData } from '@/lib/cvData.js';
 import { motion } from 'framer-motion';
+import { asset } from '@/lib/utils';
 
 const CVPage = () => {
   const { toast } = useToast();
@@ -16,7 +17,7 @@ const CVPage = () => {
   const cvElementId = 'cv-document-template';
 
   const handleDownloadPDF = () => {
-  const pdfUrl = "/cv/cv-elandry-firgiawan.pdf";
+  const pdfUrl = asset("cv/elandry-firgiawan-cv.pdf");
 
   const link = document.createElement("a");
     link.href = pdfUrl;
@@ -32,7 +33,7 @@ const CVPage = () => {
   };
 
   const handlePrint = () => {
-    const pdfUrl = "/cv/cv-elandry-firgiawan.pdf";
+    const pdfUrl = asset("cv/elandry-firgiawan-cv.pdf");
     window.open(pdfUrl, "_blank");
   };
 
@@ -99,7 +100,7 @@ const CVPage = () => {
               */}
               <div className="w-full max-w-5xl rounded-xl border border-border overflow-hidden bg-white shadow-sm">
                 <iframe
-                  src="/cv/elandry-firgiawan-cv.pdf#toolbar=0&navpanes=0&scrollbar=0"
+                  src={asset("cv/elandry-firgiawan-cv.pdf#toolbar=0&navpanes=0&scrollbar=0")}
                   title="CV Preview"
                   className="w-full h-[1200px]"
                 />

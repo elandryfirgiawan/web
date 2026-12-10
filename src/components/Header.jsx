@@ -46,7 +46,7 @@ const Header = () => {
               <img className="w-full h-full object-cover rounded-xl" src={logoEl} alt="profile" />
             </div>
             <span className="text-xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
-              Elandry Firigawan
+              Elandry Firgiawan
             </span>
           </Link>
 

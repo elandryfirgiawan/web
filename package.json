@@ -6,6 +6,7 @@
 	"scripts": {
 	  "dev": "vite --host :: --port 3000",
 	  "build": "vite build",
+	  "build:xampp": "vite build --base=/portfolio/ --outDir C:/xampp/htdocs/portfolio --emptyOutDir",
 	  "preview": "vite preview",
 	  "lint": "eslint . --quiet",
 	  "lint:warn": "eslint ."
