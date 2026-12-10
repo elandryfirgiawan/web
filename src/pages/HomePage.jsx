@@ -24,7 +24,7 @@ const HomePage = () => {
   return (
     <>
       <Helmet>
-        <title>Elandry Firigawan - Full Stack Web Developer & IT Support</title>
+        <title>Elandry Firgiawan - Full Stack Web Developer & IT Support</title>
         <meta name="description" content="Professional portfolio showcasing full stack web development projects and IT support expertise. Specializing in React, Node.js, and modern web technologies." />
       </Helmet>
 
