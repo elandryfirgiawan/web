@@ -4,7 +4,7 @@ import { Menu, Moon, Sun } from 'lucide-react';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { Button } from '@/components/ui/button';
 import { useTheme } from '@/context/ThemeContext.jsx';
-import logoEl from "../assets/image/logoelicon.png";
+import logoEl from "../assets/image/logoelan.png";
 
 const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);

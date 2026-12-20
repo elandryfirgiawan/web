@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Github, Linkedin, Mail } from 'lucide-react';
-import logoEl from "../assets/image/logoelicon.png"
+import logoEl from "../assets/image/logoelan.png"
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
