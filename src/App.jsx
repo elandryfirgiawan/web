@@ -10,6 +10,7 @@ import CVPage from './pages/CVPage';
 import ContactPage from './pages/ContactPage';
 import { ThemeProvider } from '@/context/ThemeContext.jsx';
 import CertificatesPage from './pages/CertificatesPage';
+import NotFoundPage from './pages/NotFoundPage';
 
 function App() {
   return (
@@ -24,6 +25,7 @@ function App() {
           <Route path="/skills" element={<SkillsPage />} />
           <Route path="/cv" element={<CVPage />} />
           <Route path="/contact" element={<ContactPage />} />
+          <Route path="*" element={<NotFoundPage />} />
         </Routes>
         <Toaster />
       </Router>
