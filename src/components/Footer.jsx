@@ -22,7 +22,7 @@ const Footer = () => {
                 <img className="w-full h-full object-cover rounded-xl" src={logoEl} alt="Profile" />
               </div>
               <span className="text-xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
-                Elandry Firigiawan
+                Elandry Firgiawan
               </span>
             </div>
             <p className="text-sm text-muted-foreground leading-relaxed">
