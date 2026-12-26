@@ -1,12 +1,12 @@
 import React, { useState } from 'react';
 import { Helmet } from 'react-helmet';
-import { Mail, MapPin, Send } from 'lucide-react';
+import { Mail, MapPin } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { Label } from '@/components/ui/label';
 import { Card, CardContent } from '@/components/ui/card';
-import { useToast } from '@/hooks/use-toast';
+import { toast } from 'sonner';
 import Header from '@/components/Header.jsx';
 import Footer from '@/components/Footer.jsx';
 import ScrollToTopButton from '@/components/ScrollToTopButton.jsx';
@@ -14,14 +14,12 @@ import { motion } from 'framer-motion';
 import { FaWhatsapp } from 'react-icons/fa';
 
 const ContactPage = () => {
-  const { toast } = useToast();
   const [formData, setFormData] = useState({
     name: '',
     email: '',
     subject: '',
     message: ''
   });
-  const [isSubmitting, setIsSubmitting] = useState(false);
 
   const handleChange = (e) => {
     setFormData({
@@ -30,28 +28,25 @@ const ContactPage = () => {
     });
   };
 
-  const handleSubmit = async (e) => {
+  // The site has no backend, so the form hands the message to the visitor's own WhatsApp or email app.
+  const handleSubmit = (e) => {
     e.preventDefault();
-    
-    if (!formData.name || !formData.email || !formData.message) {
-      toast({
-        title: "Missing fields",
-        description: "Please fill in all required fields.",
-        variant: "destructive"
-      });
-      return;
+
+    const viaEmail = e.nativeEvent.submitter?.value === 'email';
+    const { name, email, subject, message } = formData;
+    const title = subject || `Message from ${name}`;
+    const body = `${message}\n\n${name}\n${email}`;
+    const [address] = contactInfo.find((info) => info.label === (viaEmail ? 'Email' : 'WhatsApp')).href.split('?');
+
+    if (viaEmail) {
+      window.location.href = `${address}?subject=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
+    } else {
+      window.open(`${address}?text=${encodeURIComponent(`${title}\n\n${body}`)}`, '_blank', 'noopener');
     }
 
-    setIsSubmitting(true);
-
-    setTimeout(() => {
-      toast({
-        title: "Message sent",
-        description: "Thank you for reaching out. I'll get back to you soon."
-      });
-      setFormData({ name: '', email: '', subject: '', message: '' });
-      setIsSubmitting(false);
-    }, 1500);
+    toast(viaEmail ? 'Opening your email app' : 'Opening WhatsApp', {
+      description: 'Your message is filled in. Press send there to deliver it.'
+    });
   };
 
   const contactInfo = [
@@ -98,7 +93,7 @@ const ContactPage = () => {
                 Get in touch
               </h1>
               <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-                Have a project in mind or need technical assistance? I'd love to hear from you. Send me a message and I'll respond as soon as possible.
+                Hiring for a role or planning a project? Send me a message by WhatsApp or email and I'll reply as soon as possible.
               </p>
             </motion.div>
 
@@ -176,21 +171,29 @@ const ContactPage = () => {
                         />
                       </div>
 
-                      <Button
-                        type="submit"
-                        size="lg"
-                        disabled={isSubmitting}
-                        className="w-full md:w-auto bg-primary text-primary-foreground hover:bg-primary/90 disabled:opacity-50 disabled:cursor-not-allowed min-h-[44px]"
-                      >
-                        {isSubmitting ? (
-                          'Sending...'
-                        ) : (
-                          <>
-                            Send message
-                            <Send className="ml-2 w-4 h-4" />
-                          </>
-                        )}
-                      </Button>
+                      <div className="flex flex-col sm:flex-row gap-3">
+                        <Button
+                          type="submit"
+                          name="channel"
+                          value="whatsapp"
+                          size="lg"
+                          className="w-full sm:w-auto bg-primary text-primary-foreground hover:bg-primary/90 min-h-[44px]"
+                        >
+                          <FaWhatsapp className="mr-2 w-4 h-4" />
+                          Send via WhatsApp
+                        </Button>
+                        <Button
+                          type="submit"
+                          name="channel"
+                          value="email"
+                          size="lg"
+                          variant="outline"
+                          className="w-full sm:w-auto border-border bg-card text-foreground hover:border-primary/50 hover:bg-primary/10 min-h-[44px]"
+                        >
+                          <Mail className="mr-2 w-4 h-4" />
+                          Send by email
+                        </Button>
+                      </div>
                     </form>
                   </CardContent>
                 </Card>
@@ -238,11 +241,11 @@ const ContactPage = () => {
                   <CardContent className="p-4 md:p-6">
                     <h3 className="text-base md:text-lg font-semibold mb-3 md:mb-4 text-foreground">Availability</h3>
                     <p className="text-xs md:text-sm text-muted-foreground leading-relaxed mb-4">
-                      I'm currently available for freelance projects and consulting work. Typical response time is within 24 hours.
+                      I'm open to full-time roles and freelance projects. Typical response time is within 24 hours.
                     </p>
                     <div className="flex items-center space-x-2">
                       <div className="w-3 h-3 rounded-full bg-foreground animate-pulse-glow"></div>
-                      <span className="text-xs md:text-sm font-medium text-foreground">Available for new projects</span>
+                      <span className="text-xs md:text-sm font-medium text-foreground">Available for new opportunities</span>
                     </div>
                   </CardContent>
                 </Card>

@@ -11,7 +11,7 @@ import certificates from '@/data/certificates';
 const CertificatesPage = () => {
   const [activeFilter, setActiveFilter] = useState('All');
 
-  const categories = ['All', 'Frontend', 'Backend', 'Full Stack', 'IT Support'];
+  const categories = ['All', 'Frontend', 'Backend', 'Full Stack', 'IT Support', 'Professional'];
 
   const filteredCertificates = activeFilter === 'All'
     ? certificates
@@ -46,6 +46,7 @@ const CertificatesPage = () => {
               </p>
             </motion.div>
 
+            {certificates.length > 3 && (
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -61,6 +62,7 @@ const CertificatesPage = () => {
                 />
               ))}
             </motion.div>
+            )}
 
             {/* Grid lebih rapat + kolom lebih banyak supaya card terasa lebih kecil */}
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">

@@ -1,20 +1,15 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { Helmet } from 'react-helmet';
 import { Download, Printer } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { useToast } from '@/hooks/use-toast';
+import { toast } from 'sonner';
 import Header from '@/components/Header.jsx';
 import Footer from '@/components/Footer.jsx';
 import ScrollToTopButton from '@/components/ScrollToTopButton.jsx';
-import CVTemplate from '@/components/CVTemplate.jsx';
-import { cvData } from '@/lib/cvData.js';
 import { motion } from 'framer-motion';
 import { asset } from '@/lib/utils';
 
 const CVPage = () => {
-  const { toast } = useToast();
-  const [isGenerating, setIsGenerating] = useState(false);
-  const cvElementId = 'cv-document-template';
 
   const handleDownloadPDF = () => {
   const pdfUrl = asset("cv/elandry-firgiawan-cv.pdf");
@@ -26,10 +21,7 @@ const CVPage = () => {
     link.click();
     document.body.removeChild(link);
 
-    toast({
-      title: "Success",
-      description: "CV downloaded successfully.",
-    });
+    toast('CV download started');
   };
 
   const handlePrint = () => {
