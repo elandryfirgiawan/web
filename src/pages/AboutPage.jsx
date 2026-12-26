@@ -52,7 +52,7 @@ const AboutPage = () => {
     {
       icon: Award,
       title: 'BNSP certified',
-      description: 'Indonesian Professional Certification Authority'
+      description: 'Assistant Web Developer, issued August 2026'
     },
     {
       icon: Target,
