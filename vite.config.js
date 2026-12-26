@@ -4,7 +4,7 @@ import react from '@vitejs/plugin-react'
 import { fileURLToPath, URL } from 'node:url'
 
 // Vercel sets this to the project's custom domain once one is connected, and to its vercel.app domain before that.
-const siteUrl = `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL || 'web-rose-two-43.vercel.app'}`
+const siteUrl = `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL || 'elandryfirgiawan-web.vercel.app'}`
 
 // Link previews and sitemaps need absolute URLs, so they are filled in at build time.
 const siteMetadata = () => ({
