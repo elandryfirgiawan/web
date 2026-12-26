@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Github, Linkedin, Mail } from 'lucide-react';
-import logoEl from "../assets/image/logoelan.png"
+import logoEl from "../assets/image/logo.webp"
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -21,7 +21,7 @@ const Footer = () => {
               <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-primary to-secondary flex items-center justify-center font-bold text-lg text-primary-foreground">
                 <img className="w-full h-full object-cover rounded-xl" src={logoEl} alt="Profile" />
               </div>
-              <span className="text-xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
+              <span className="text-xl font-bold gradient-text">
                 Elandry Firgiawan
               </span>
             </div>

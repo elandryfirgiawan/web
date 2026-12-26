@@ -7,19 +7,26 @@ import Header from '@/components/Header.jsx';
 import Footer from '@/components/Footer.jsx';
 import ScrollToTopButton from '@/components/ScrollToTopButton.jsx';
 import { motion } from 'framer-motion';
-import fotoCV from "../assets/image/profile.jpeg";
+import fotoCV from "../assets/image/profile.webp";
 
 const AboutPage = () => {
   const timeline = [
     {
-      year: 'Nov 2025 - Mei 2026',
-      title: 'Backend Developer',
-      company: 'Huabao Indonesia PT.Bousuo Taman Indusrial investment Group',
-      description: 'At PT Baoshuo Taman Industri Investment Group (Huabao Indonesia), I expanded my career as a Software Engineer by working on large-scale Mobile Recruitment, HRIS, legal management, and internship systems. This role strengthened my experience in building enterprise-level solutions, supporting digital transformation, and collaborating across departments to improve operational efficiency.',
+      year: 'May 2026 – Present',
+      title: 'Full Stack Web Developer (Part-time, Remote)',
+      company: 'PT QMB New Energy Materials',
+      description: 'I design and build web applications for a nickel processing and new energy materials company in the Indonesia Morowali Industrial Park. My work covers the full cycle: requirements, MySQL database design, Laravel REST APIs, responsive interfaces, and deployment to Ubuntu VPS servers and Vercel.',
       icon: Briefcase
     },
     {
-      year: 'Mei 2025 – Jul 2025',
+      year: 'Nov 2025 – May 2026',
+      title: 'HRIS IT Support & Backend Developer',
+      company: 'PT Baoshuo Taman Industri Investment Group (Huabao Indonesia)',
+      description: 'I built backend systems for mobile recruitment, HRIS, legal case management, and internships. This included an HRIS database schema for BPJS services supporting 8,000+ employee records and a legal case system with 7 access levels, alongside day-to-day IT support.',
+      icon: Briefcase
+    },
+    {
+      year: 'May 2025 – Jul 2025',
       title: 'Full Stack Developer',
       company: 'SMP 2 Tanantovea School',
       description: 'At SMP 2 Tanantovea, I gained experience in developing and managing educational web platforms remotely. I was responsible for ensuring the school’s website could support information delivery and digital presence effectively, while improving accessibility and user experience for students, teachers, and the public.',
@@ -36,7 +43,7 @@ const AboutPage = () => {
       year: '2021 - 2025',
       title: 'Bachelor of Mathematics',
       company: 'Tadulako University',
-      description: 'Graduated with honors in Mathematics from Tadulako University, with a strong foundation in analytical thinking and problem-solving. Transitioned into a career as a Web Developer, focusing on building efficient, scalable web applications using modern technologies.',
+      description: 'Studied mathematics with coursework in database systems, algorithms, data mining, and bioinformatics. My thesis was a web application that classifies breast cancer from DNA sequence data using machine learning.',
       icon: GraduationCap
     }
   ];
@@ -44,8 +51,8 @@ const AboutPage = () => {
   const achievements = [
     {
       icon: Award,
-      title: 'IT Support Huabao',
-      description: 'Professional level certification'
+      title: 'BNSP certified',
+      description: 'Indonesian Professional Certification Authority'
     },
     {
       icon: Target,
@@ -58,7 +65,7 @@ const AboutPage = () => {
     <>
       <Helmet>
         <title>About - Elandry Firgiawan</title>
-        <meta name="description" content="Learn about my journey as a full stack web developer and IT support specialist. Over 5 years of experience building modern web applications and solving technical challenges." />
+        <meta name="description" content="Learn about my journey as a full stack web developer and IT support specialist. Over 1 year of experience building web applications for industry, education, and government." />
       </Helmet>
 
       <div className="min-h-screen bg-background text-foreground">
@@ -88,13 +95,13 @@ const AboutPage = () => {
                   </h1>
                   <div className="space-y-4 text-sm md:text-base text-muted-foreground leading-relaxed">
                     <p>
-                      With over 1 year of experience in web development and IT support, I specialize in creating robust, scalable applications that solve real-world problems. My journey began in IT support, where I developed a deep understanding of system architecture and user needs.
+                      I'm a mathematics graduate turned full stack developer. I started with a digital guest management system for the Audit Board of Indonesia (BPK) in Central Sulawesi, and have since built recruitment, HR, legal, and internship systems for industrial companies in Morowali.
                     </p>
                     <p>
-                      This foundation led me to full stack development, where I combine technical expertise with a user-first approach. I've worked on projects ranging from e-commerce platforms to enterprise dashboards, always focusing on clean code, performance, and maintainability.
+                      I work across the whole application: gathering requirements, designing the database, building APIs with Laravel, creating interfaces with React and Vue, and running the servers it is deployed on.
                     </p>
                     <p>
-                      When I'm not coding, you'll find me exploring new technologies, contributing to open source projects, or helping others solve technical challenges. I believe in continuous learning and sharing knowledge with the developer community.
+                      My IT support experience keeps me close to the people who use these systems every day, so I aim for software that is easy to use and easy to maintain.
                     </p>
                   </div>
                 </div>
@@ -153,7 +160,7 @@ const AboutPage = () => {
             >
               <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-4 text-foreground">Experience timeline</h2>
               <p className="text-sm md:text-base text-muted-foreground">
-                My professional journey from Software Engineer
+                Where I've worked and studied
               </p>
             </motion.div>
 

@@ -23,6 +23,7 @@
 
   /* Secondary lebih soft dan elegan */
   --secondary: 220 18% 88%;
+  --gradient-end: 220 50% 40%;
   --secondary-foreground: 30 18% 20%;
 
   --muted: 220 20% 94%;
@@ -52,6 +53,7 @@
     --primary: 180 100% 50%;
     --primary-foreground: 15 23% 16%;
     --secondary: 220 80% 60%;
+    --gradient-end: 220 80% 60%;
     --secondary-foreground: 241 90% 97%;
     --muted: 15 23% 28%;
     --muted-foreground: 241 20% 70%;
@@ -179,7 +181,7 @@
 .animate-pulse-glow { animation: pulse-glow 2s ease-in-out infinite; }
 
 .gradient-text {
-  background: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--secondary)) 100%);
+  background: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--gradient-end)) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;

@@ -1,8 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet';
-import { ArrowRight, ChevronDown, Code, Wrench, Zap } from 'lucide-react';
-import { FaGithub } from 'react-icons/fa';
+import { ArrowRight, ChevronDown, Database, FileText, Server, ShieldCheck } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
@@ -13,19 +12,19 @@ import { motion } from 'framer-motion';
 import projects from '@/data/projects';
 
 const HomePage = () => {
-  const featuredProjects = projects.filter(p => p.category.includes('Full Stack')).slice(0, 2);
+  const featuredProjects = projects.filter(p => p.caseStudy);
 
   const skills = [
-    { icon: Code, label: 'Frontend Development', count: '8+ frameworks' },
-    { icon: Wrench, label: 'IT Support', count: '1 years' },
-    { icon: Zap, label: 'Backend Development', count: '12+ technologies' }
+    { icon: Database, label: '8,000+ employee records', count: 'Supported by an HRIS database schema I designed' },
+    { icon: ShieldCheck, label: '7 access levels', count: 'In a legal case management system I developed' },
+    { icon: Server, label: 'Database to deployment', count: 'Full stack delivery, including Linux VPS administration' }
   ];
 
   return (
     <>
       <Helmet>
         <title>Elandry Firgiawan - Full Stack Web Developer & IT Support</title>
-        <meta name="description" content="Professional portfolio showcasing full stack web development projects and IT support expertise. Specializing in React, Node.js, and modern web technologies." />
+        <meta name="description" content="Full stack web developer in Indonesia building recruitment, HR, and internship systems with Laravel, React, and Vue, from database design to deployment." />
       </Helmet>
 
       <div className="min-h-screen bg-background text-foreground">
@@ -35,8 +34,8 @@ const HomePage = () => {
         <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-15">
           <div className="absolute inset-0 z-0">
             <img
-              src="https://images.unsplash.com/photo-1636073320770-e9e886643dc9"
-              alt="Technology background with code and circuits"
+              src="https://images.unsplash.com/photo-1636073320770-e9e886643dc9?auto=format&fit=crop&w=1920&q=70"
+              alt=""
               className="w-full h-full object-cover opacity-40 dark:opacity-100 transition-opacity duration-300"
             />
             <div className="absolute inset-0 bg-gradient-to-b from-background/95 via-background/90 to-background"></div>
@@ -53,13 +52,13 @@ const HomePage = () => {
               <Badge className="mb-6 bg-primary/10 text-primary border-primary/20 hover:bg-primary/20">
                 Available for new opportunities
               </Badge>
-              <h1 className="text-3x1 sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight text-foreground" style={{ letterSpacing: '-0.02em' }}>
-                Software Engineer Fullstack Web Developer
+              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight text-foreground" style={{ letterSpacing: '-0.02em' }}>
+                I build web systems that
                 <br />
-                <span className="gradient-text">& IT Support</span>
+                <span className="gradient-text">replace manual work</span>
               </h1>
               <p className="text-base sm:text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-8 leading-relaxed">
-                Building modern web applications and providing comprehensive IT solutions with 1 years of experience in development and technical support.
+                I'm Elandry Firgiawan, a full stack developer working with Laravel, React, and Vue. I've built recruitment, HR, and internship systems for industrial companies in Indonesia, from database design to server deployment.
               </p>
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto">
 
@@ -73,21 +72,16 @@ const HomePage = () => {
                   </Button>
                 </Link>
 
-                <a
-                  href="https://github.com/elandryfirgiawan"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-full sm:w-auto"
-                >
+                <Link to="/cv" className="w-full sm:w-auto">
                   <Button
                     size="lg"
                     variant="outline"
                     className="w-full sm:w-auto border-border bg-card text-foreground hover:border-primary/50 hover:bg-primary/10 min-h-[44px] group"
                   >
-                    <FaGithub className="mr-2 w-5 h-5 group-hover:scale-110 transition-transform duration-200" />
-                    GitHub
+                    <FileText className="mr-2 w-5 h-5" />
+                    View CV
                   </Button>
-                </a>
+                </Link>
 
                 <Link to="/contact" className="w-full sm:w-auto">
                   <Button
@@ -95,7 +89,7 @@ const HomePage = () => {
                     variant="outline"
                     className="w-full sm:w-auto border-border bg-card text-foreground hover:border-primary/50 hover:bg-primary/10 min-h-[44px]"
                   >
-                    Get in touch
+                    Discuss a project
                   </Button>
                 </Link>
 
@@ -150,11 +144,11 @@ const HomePage = () => {
             >
               <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-4 text-foreground">Featured projects</h2>
               <p className="text-sm md:text-base text-muted-foreground max-w-2xl mx-auto">
-                A selection of recent work showcasing full stack development and problem-solving skills.
+                The problem, my role, and what was delivered in three of my projects.
               </p>
             </motion.div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 mb-10 md:mb-12">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 mb-10 md:mb-12">
               {featuredProjects.map((project, index) => (
                 <motion.div
                   key={index}
@@ -163,21 +157,24 @@ const HomePage = () => {
                   viewport={{ once: true }}
                   transition={{ duration: 0.5, delay: index * 0.1 }}
                 >
-                  <Card className="group overflow-hidden border-border bg-card hover:border-primary/50 transition-all duration-300 h-full shadow-sm hover:shadow-md flex flex-col">
+                  <Card className="group relative overflow-hidden border-border bg-card hover:border-primary/50 transition-all duration-300 h-full shadow-sm hover:shadow-md flex flex-col">
                     <div className="relative overflow-hidden aspect-video bg-muted">
                       <img
                         src={project.image}
                         alt={project.title}
+                        loading="lazy"
                         className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-background/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                     </div>
                     <CardContent className="p-4 md:p-6 flex-1 flex flex-col">
                       <h3 className="text-lg md:text-xl font-semibold mb-2 text-foreground group-hover:text-primary transition-colors duration-200">
-                        {project.title}
+                        <Link to={`/projects/${project.slug}`} className="after:absolute after:inset-0">
+                          {project.title}
+                        </Link>
                       </h3>
                       <p className="text-sm md:text-base text-muted-foreground leading-relaxed mb-4 flex-1">
-                        {project.description}
+                        {project.caseStudy.summary}
                       </p>
                       <div className="flex flex-wrap gap-2 mt-auto">
                         {project.tags.map((tag, idx) => (
