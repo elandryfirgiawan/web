@@ -46,7 +46,8 @@ const projects = [
     image: asset('project/latihan-mandarin.webp'),
     tags: ['Next.js', 'React', 'TypeScript', 'Open Source'],
     category: ['Frontend'],
-    github: 'https://github.com/elandryfirgiawan/latihan-mandarin'
+    github: 'https://github.com/elandryfirgiawan/latihan-mandarin',
+    demo: 'https://latihan-mandarin.vercel.app'
   },
   {
     title: 'TypeFlow',
