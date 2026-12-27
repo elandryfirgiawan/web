@@ -41,6 +41,14 @@ const projects = [
     category: ['IT Support'],
   },
   {
+    title: 'Latihan Mandarin',
+    description: 'A free, open source website for learning Mandarin from zero in Indonesian. It covers pinyin, tones, and stroke order, then the 300 words of HSK 1 with flashcards, handwriting practice, and quizzes. Progress stays in the browser, with no account needed.',
+    image: asset('project/latihan-mandarin.webp'),
+    tags: ['Next.js', 'React', 'TypeScript', 'Open Source'],
+    category: ['Frontend'],
+    github: 'https://github.com/elandryfirgiawan/latihan-mandarin'
+  },
+  {
     title: 'TypeFlow',
     description: 'A typing practice website where people train with their own text, such as song lyrics, articles, or subtitle files. It shows speed and accuracy live, guides each finger with an on-screen keyboard, and turns missed words into a new exercise. Texts and history stay in the browser, with no account needed.',
     image: asset('project/typeflow.webp'),
