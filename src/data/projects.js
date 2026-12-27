@@ -47,7 +47,7 @@ const projects = [
     tags: ['Next.js', 'React', 'TypeScript', 'Open Source'],
     category: ['Frontend'],
     github: 'https://github.com/elandryfirgiawan/latihan-mandarin',
-    demo: 'https://latihan-mandarin.vercel.app'
+    demo: 'https://mandarin.elandryfirgiawan.my.id'
   },
   {
     title: 'TypeFlow',
