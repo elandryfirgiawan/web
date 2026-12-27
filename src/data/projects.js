@@ -41,6 +41,14 @@ const projects = [
     category: ['IT Support'],
   },
   {
+    title: 'TypeFlow',
+    description: 'A typing practice website where people train with their own text, such as song lyrics, articles, or subtitle files. It shows speed and accuracy live, guides each finger with an on-screen keyboard, and turns missed words into a new exercise. Texts and history stay in the browser, with no account needed.',
+    image: asset('project/typeflow.webp'),
+    tags: ['Next.js', 'React', 'TypeScript', 'Vercel'],
+    category: ['Frontend'],
+    demo: 'https://typeflow.elandryfirgiawan.my.id'
+  },
+  {
     title: 'Portfolio Website',
     description: 'Developed a personal portfolio website to showcase professional experience, projects, technical skills, and achievements in web development. Built using React, Tailwind CSS, and Framer Motion with a modern responsive design and smooth animations, then deployed on Vercel for fast and reliable public access.',
     image: asset('project/portofolio.webp'),
