@@ -3,11 +3,12 @@ import { asset } from '@/lib/utils';
 const projects = [
   {
     slug: 'qmb-talent-assessment',
+    featured: true,
     caseStudy: {
       summary: 'An online psychological testing platform that takes candidates from registration to scored results.',
       client: 'PT QMB New Energy Materials',
       period: '2026',
-      role: 'Full stack developer, responsible for architecture, frontend, backend, and deployment',
+      role: 'Co-developer on a collaborative project, working across architecture, frontend, backend, and deployment',
       problem: 'QMB needed one place to assess candidates for recruitment and employee development, covering registration, testing, and results.',
       solution: [
         'Built a candidate site where people register or enter a test with an exam token.',
@@ -41,8 +42,25 @@ const projects = [
     category: ['IT Support'],
   },
   {
+    slug: 'latihan-mandarin',
+    caseStudy: {
+      summary: 'A free, open source course that takes Indonesian speakers from their first Mandarin tones to HSK 7–9.',
+      client: 'Personal open source project',
+      period: '2026',
+      role: 'Creator and developer',
+      problem: 'Many Mandarin learning resources assume that the learner reads English. This project explains everything in Indonesian, for free and without an account.',
+      solution: [
+        'Built lessons for pinyin, the four tones, and stroke order as a starting point for beginners.',
+        'Organized 10,896 words into 427 lessons, each with example sentences, grammar, flashcards, and a quiz.',
+        'Added handwriting, listening, and sentence-building exercises.',
+        'Created a review schedule that repeats cards after 1, 3, 7, 14, and 30 days.',
+        'Stored lessons as JSON files with automated checks, so contributors can correct or add material.'
+      ],
+      outcome: 'The full course from HSK 1 to HSK 7–9 is available online, with the source code on GitHub. The meanings, examples, and grammar notes were written with AI assistance and have not yet been reviewed by a native speaker, so corrections are welcome.',
+      gallery: []
+    },
     title: 'Latihan Mandarin',
-    description: 'A free, open source website for learning Mandarin from zero in Indonesian. It covers pinyin, tones, and stroke order, then the 300 words of HSK 1 with flashcards, handwriting practice, and quizzes. Progress stays in the browser, with no account needed.',
+    description: 'A free, open source website for learning Mandarin from zero in Indonesian. It covers pinyin, tones, and stroke order, then 10,896 words from HSK 1 to HSK 7–9 in 427 lessons with flashcards, handwriting, listening practice, and quizzes. Progress stays in the browser, with no account needed.',
     image: asset('project/latihan-mandarin.webp'),
     tags: ['Next.js', 'React', 'TypeScript', 'Open Source'],
     category: ['Frontend'],
@@ -50,6 +68,23 @@ const projects = [
     demo: 'https://mandarin.elandryfirgiawan.my.id'
   },
   {
+    slug: 'typeflow',
+    caseStudy: {
+      summary: 'A typing trainer that lets people practice with text they care about, without an account or a server.',
+      client: 'Personal project',
+      period: '2026',
+      role: 'Creator and developer',
+      problem: 'Typing practice often relies on random words. TypeFlow lets people use their own lyrics, articles, or notes instead.',
+      solution: [
+        'Built text import from pasted text and from TXT, Markdown, LRC, SRT, and VTT files, with timestamps removed automatically.',
+        'Displayed speed, accuracy, and time live, with timed sessions or practice until the text ends.',
+        'Added an on-screen QWERTY keyboard that shows the next key and which finger to use.',
+        'Turned missed words into a follow-up exercise.',
+        'Kept the typing engine separate from the interface and covered it with automated tests.'
+      ],
+      outcome: 'TypeFlow runs as a static website, and texts and history are saved only in the browser.',
+      gallery: []
+    },
     title: 'TypeFlow',
     description: 'A typing practice website where people train with their own text, such as song lyrics, articles, or subtitle files. It shows speed and accuracy live, guides each finger with an on-screen keyboard, and turns missed words into a new exercise. Texts and history stay in the browser, with no account needed.',
     image: asset('project/typeflow.webp'),
@@ -58,6 +93,22 @@ const projects = [
     demo: 'https://typeflow.elandryfirgiawan.my.id'
   },
   {
+    slug: 'codebyai',
+    caseStudy: {
+      summary: 'A desktop code editor that brings files, code, and terminals together in one window. It is still in development.',
+      client: 'Personal project',
+      period: '2026, in development',
+      role: 'Creator and developer',
+      problem: 'The goal is one desktop workspace for editing code, running terminals, and later managing Docker containers and working with an AI assistant.',
+      solution: [
+        'Built the desktop backend in Rust with Tauri 2, and the interface in TypeScript.',
+        'Combined a file tree, a tabbed Monaco editor, and built-in terminals.',
+        'Restricted file access to the project folder that the user opens.',
+        'Wrote Rust tests for file handling and an end-to-end test for the Linux app.'
+      ],
+      outcome: 'Version 0.1.0 runs on Linux, and the Windows build is still to be verified. Docker support and the AI assistant are planned and not yet available.',
+      gallery: []
+    },
     title: 'CodeByAi',
     status: 'In development',
     description: 'A desktop code editor built with Rust and Tauri. The first version opens a project folder and combines a file tree, a tabbed Monaco editor, and built-in terminals in one window. It runs on Linux, and the Windows build is still to be verified. Docker containers and an AI assistant are planned next.',
@@ -76,6 +127,7 @@ const projects = [
   },
   {
     slug: 'huabao-internship-portal',
+    featured: true,
     caseStudy: {
       summary: 'A portal that moves internship onboarding and monitoring into one system, separate from employee data.',
       client: 'PT Baoshuo Taman Industri Investment Group (Huabao Indonesia)',
@@ -104,6 +156,7 @@ const projects = [
   },
   {
     slug: 'breast-cancer-classification',
+    featured: true,
     caseStudy: {
       summary: 'A thesis project that turns a machine learning model for DNA sequences into a usable web application.',
       client: 'Thesis project, Tadulako University',
