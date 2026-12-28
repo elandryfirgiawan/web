@@ -11,7 +11,7 @@ import Header from '@/components/Header.jsx';
 import Footer from '@/components/Footer.jsx';
 import ScrollToTopButton from '@/components/ScrollToTopButton.jsx';
 import { motion } from 'framer-motion';
-import { FaWhatsapp } from 'react-icons/fa';
+import { FaLinkedin, FaWhatsapp } from 'react-icons/fa';
 
 const ContactPage = () => {
   const [formData, setFormData] = useState({
@@ -61,6 +61,12 @@ const ContactPage = () => {
       label: 'WhatsApp',
       value: '082236945632',
       href: 'https://wa.me/6282236945632?text=Hello%20I%20want%20to%20discuss%20a%20project',
+    },
+    {
+      icon: FaLinkedin,
+      label: 'LinkedIn',
+      value: 'linkedin.com/in/elandry-firgiawan',
+      href: 'https://www.linkedin.com/in/elandry-firgiawan/'
     },
     {
       icon: MapPin,
