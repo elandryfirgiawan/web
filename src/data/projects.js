@@ -58,6 +58,14 @@ const projects = [
     demo: 'https://typeflow.elandryfirgiawan.my.id'
   },
   {
+    title: 'CodeByAi',
+    status: 'In development',
+    description: 'A desktop code editor built with Rust and Tauri. The first version opens a project folder and combines a file tree, a tabbed Monaco editor, and built-in terminals in one window. It runs on Linux, and the Windows build is still to be verified. Docker containers and an AI assistant are planned next.',
+    image: asset('project/codebyai.webp'),
+    tags: ['Rust', 'Tauri', 'TypeScript', 'Monaco Editor'],
+    category: ['Desktop'],
+  },
+  {
     title: 'Portfolio Website',
     description: 'Developed a personal portfolio website to showcase professional experience, projects, technical skills, and achievements in web development. Built using React, Tailwind CSS, and Framer Motion with a modern responsive design and smooth animations, then deployed on Vercel for fast and reliable public access.',
     image: asset('project/portofolio.webp'),

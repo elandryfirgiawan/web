@@ -11,7 +11,7 @@ import projects from '@/data/projects';
 const ProjectsPage = () => {
   const [activeFilter, setActiveFilter] = useState('All');
 
-  const categories = ['All', 'Frontend', 'Backend', 'Full Stack', 'IT Support'];
+  const categories = ['All', 'Frontend', 'Backend', 'Full Stack', 'Desktop', 'IT Support'];
 
  const filteredProjects = activeFilter === 'All'
     ? projects

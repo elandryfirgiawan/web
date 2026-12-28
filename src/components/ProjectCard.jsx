@@ -52,6 +52,11 @@ const ProjectCard = ({ project, index }) => {
           <h3 className="text-xl font-semibold mb-2 text-foreground group-hover:text-primary transition-colors duration-200">
             {project.title}
           </h3>
+          {project.status && (
+            <Badge variant="outline" className="self-start mb-3 border-primary/50 text-primary">
+              {project.status}
+            </Badge>
+          )}
           <p className="text-sm text-muted-foreground leading-relaxed mb-4 flex-1">
             {project.description}
           </p>
