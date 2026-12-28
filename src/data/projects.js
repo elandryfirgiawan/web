@@ -14,9 +14,10 @@ const projects = [
       summary: 'An online admissions site where applicants register, upload documents, take the entrance test, and follow their status.',
       client: 'Politeknik Bosowa, a unit under Bosowa Education',
       period: '2026',
-      role: 'Web developer and software engineer at Bosowa Education',
+      role: 'Web developer and software engineer at Bosowa Education, working on the Vue.js frontend and the Laravel API',
       problem: 'Applicants need to complete every admission step without visiting the campus, and to see where their application stands at any time.',
       solution: [
+        'A Laravel API that serves the Vue.js frontend.',
         'A public site in Indonesian and English that presents study programs, admission paths, fees, and common questions.',
         'Applicant accounts with a three-step form that can be saved and continued later.',
         'Document and payment uploads that the admissions committee reviews.',
@@ -30,28 +31,58 @@ const projects = [
     org: 'Politeknik Bosowa',
     year: '2026',
     image: asset('project/pmb-politeknik-bosowa.webp'),
-    tags: ['Vue.js', 'Vuetify', 'Vite'],
+    tags: ['Vue.js', 'Vuetify', 'Laravel', 'REST API'],
     demo: 'https://pmb.politeknikbosowa.ac.id/'
   },
   {
+    slug: 'sismik-politeknik-bosowa',
+    caseStudy: {
+      summary: 'The academic information system of Politeknik Bosowa, built with a Vue.js frontend and a Laravel API.',
+      client: 'Politeknik Bosowa, a unit under Bosowa Education',
+      period: '2026',
+      role: 'Web developer and software engineer at Bosowa Education, working on the Vue.js frontend and the Laravel API',
+      problem: 'A campus needs one place for its academic information, open only to people with a campus account.',
+      solution: [
+        'A Laravel API that handles the backend and serves data to the interface.',
+        'A Vue.js interface built with Vuetify components, kept separate from the backend.',
+        'Sign-in with a campus account, including password recovery.',
+        'The same visual style as the admissions site and the LMS, so the three systems feel familiar to use.'
+      ],
+      outcome: 'SISMIK is online for campus account holders. Its content is private, so this page shows only the sign-in screen.',
+      gallery: []
+    },
     title: 'SISMIK Politeknik Bosowa',
     group: 'work',
     org: 'Politeknik Bosowa',
     year: '2026',
-    summary: 'The academic information system of Politeknik Bosowa. Access requires a campus account.',
     image: asset('project/sismik-politeknik-bosowa.webp'),
-    tags: ['Vue.js', 'Vuetify', 'Vite'],
+    tags: ['Vue.js', 'Vuetify', 'Laravel', 'REST API'],
     demo: 'https://sismik.politeknikbosowa.ac.id/login'
   },
   {
+    slug: 'lms-politeknik-bosowa',
+    caseStudy: {
+      summary: 'A learning management system for course materials, assignments, quizzes, and class attendance.',
+      client: 'Politeknik Bosowa, a unit under Bosowa Education',
+      period: '2026, in beta',
+      role: 'Web developer and software engineer at Bosowa Education, working on the Vue.js frontend and the Laravel API',
+      problem: 'Course materials, assignments, quizzes, and attendance are part of every class. The LMS brings them together in one place.',
+      solution: [
+        'A Laravel API that handles the backend and serves data to the interface.',
+        'A Vue.js interface built with Vuetify components, kept separate from the backend.',
+        'Class features for materials, assignments, quizzes, and attendance.',
+        'Sign-in with a student number or email, protected by a Cloudflare Turnstile check against bots.'
+      ],
+      outcome: 'The beta version is online for campus account holders. Its content is private, so this page shows only the sign-in screen.',
+      gallery: []
+    },
     title: 'LMS Politeknik Bosowa',
     group: 'work',
     org: 'Politeknik Bosowa',
     year: '2026',
     status: 'Beta',
-    summary: 'A learning management system for course materials, assignments, quizzes, and class attendance. Access requires a campus account.',
     image: asset('project/lms-politeknik-bosowa.webp'),
-    tags: ['Vue.js', 'Vuetify', 'Vite'],
+    tags: ['Vue.js', 'Vuetify', 'Laravel', 'REST API'],
     demo: 'https://beta-lms.politeknikbosowa.ac.id/login'
   },
   {
