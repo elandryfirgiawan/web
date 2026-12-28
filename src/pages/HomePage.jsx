@@ -12,7 +12,7 @@ import { motion } from 'framer-motion';
 import projects from '@/data/projects';
 
 const HomePage = () => {
-  const featuredProjects = projects.filter(p => p.caseStudy);
+  const featuredProjects = projects.filter(p => p.featured);
 
   const skills = [
     { icon: Database, label: '8,000+ employee records', count: 'Supported by an HRIS database schema I designed' },
