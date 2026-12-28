@@ -37,16 +37,16 @@ const projects = [
   {
     slug: 'sismik-politeknik-bosowa',
     caseStudy: {
-      summary: 'The academic information system of Politeknik Bosowa, built with a Vue.js frontend and a Laravel API.',
+      summary: 'An academic information system for course registration, grades, schedules, and tuition payments, connected to the national PDDIKTI database.',
       client: 'Politeknik Bosowa, a unit under Bosowa Education',
       period: '2026',
       role: 'Web developer and software engineer at Bosowa Education, working on the Vue.js frontend and the Laravel API',
-      problem: 'A campus needs one place for its academic information, open only to people with a campus account.',
+      problem: 'Course registration, grades, schedules, and tuition payments all belong to the same student record, and academic data must also reach PDDIKTI, the national higher education database. SISMIK handles this in one system.',
       solution: [
-        'A Laravel API that handles the backend and serves data to the interface.',
-        'A Vue.js interface built with Vuetify components, kept separate from the backend.',
-        'Sign-in with a campus account, including password recovery.',
-        'The same visual style as the admissions site and the LMS, so the three systems feel familiar to use.'
+        'Course registration (KRS), grades, and class schedules.',
+        'Tuition (SPP) payments.',
+        'Data integration with PDDIKTI directly from SISMIK.',
+        'A Laravel API for the backend, with a separate Vue.js interface built with Vuetify components.'
       ],
       outcome: 'SISMIK is online for campus account holders. Its content is private, so this page shows only the sign-in screen.',
       gallery: []
