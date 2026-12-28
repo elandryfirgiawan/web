@@ -90,7 +90,6 @@ const projects = [
     image: asset('project/typeflow.webp'),
     tags: ['Next.js', 'React', 'TypeScript', 'Vercel'],
     category: ['Frontend'],
-    github: 'https://github.com/elandryfirgiawan/TYPEFLOW',
     demo: 'https://typeflow.elandryfirgiawan.my.id'
   },
   {
