@@ -5,6 +5,7 @@ const FilterButton = ({ label, isActive, onClick }) => {
   return (
     <Button
       onClick={onClick}
+      aria-pressed={isActive}
       variant={isActive ? 'default' : 'outline'}
       className={`transition-all duration-200 ${
         isActive

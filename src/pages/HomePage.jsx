@@ -1,12 +1,13 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet';
-import { ArrowRight, ChevronDown, Database, FileText, Server, ShieldCheck } from 'lucide-react';
+import { ArrowRight, ChevronDown, Database, FileText, Github, Linkedin, Server, ShieldCheck } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import Header from '@/components/Header.jsx';
 import Footer from '@/components/Footer.jsx';
+import ProjectCard from '@/components/ProjectCard.jsx';
 import ScrollToTopButton from '@/components/ScrollToTopButton.jsx';
 import { motion } from 'framer-motion';
 import projects from '@/data/projects';
@@ -58,7 +59,7 @@ const HomePage = () => {
                 <span className="gradient-text">replace manual work</span>
               </h1>
               <p className="text-base sm:text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-8 leading-relaxed">
-                I'm Elandry Firgiawan, a full stack developer working with Laravel, React, and Vue. I've built recruitment, HR, and internship systems for industrial companies in Indonesia, from database design to server deployment.
+                I'm Elandry Firgiawan, a full stack developer working with Laravel, React, and Vue. I've built admissions, recruitment, HR, and internship systems for campuses and industrial companies in Indonesia, from database design to server deployment.
               </p>
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto">
 
@@ -93,6 +94,14 @@ const HomePage = () => {
                   </Button>
                 </Link>
 
+              </div>
+              <div className="flex items-center justify-center gap-6 mt-8 text-sm font-medium text-muted-foreground">
+                <a href="https://www.linkedin.com/in/elandry-firgiawan/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 py-2 hover:text-primary transition-colors duration-200">
+                  <Linkedin className="w-4 h-4" /> LinkedIn
+                </a>
+                <a href="https://github.com/elandryfirgiawan" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 py-2 hover:text-primary transition-colors duration-200">
+                  <Github className="w-4 h-4" /> GitHub
+                </a>
               </div>
             </motion.div>
 
@@ -149,43 +158,8 @@ const HomePage = () => {
             </motion.div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 mb-10 md:mb-12">
-              {featuredProjects.map((project, index) => (
-                <motion.div
-                  key={index}
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.5, delay: index * 0.1 }}
-                >
-                  <Card className="group relative overflow-hidden border-border bg-card hover:border-primary/50 transition-all duration-300 h-full shadow-sm hover:shadow-md flex flex-col">
-                    <div className="relative overflow-hidden aspect-video bg-muted">
-                      <img
-                        src={project.image}
-                        alt={project.title}
-                        loading="lazy"
-                        className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                      />
-                      <div className="absolute inset-0 bg-gradient-to-t from-background/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                    </div>
-                    <CardContent className="p-4 md:p-6 flex-1 flex flex-col">
-                      <h3 className="text-lg md:text-xl font-semibold mb-2 text-foreground group-hover:text-primary transition-colors duration-200">
-                        <Link to={`/projects/${project.slug}`} className="after:absolute after:inset-0">
-                          {project.title}
-                        </Link>
-                      </h3>
-                      <p className="text-sm md:text-base text-muted-foreground leading-relaxed mb-4 flex-1">
-                        {project.caseStudy.summary}
-                      </p>
-                      <div className="flex flex-wrap gap-2 mt-auto">
-                        {project.tags.map((tag, idx) => (
-                          <Badge key={idx} variant="secondary" className="text-xs bg-muted hover:bg-transparent hover:text-primary">
-                            {tag}
-                          </Badge>
-                        ))}
-                      </div>
-                    </CardContent>
-                  </Card>
-                </motion.div>
+              {featuredProjects.map((project) => (
+                <ProjectCard key={project.title} project={project} />
               ))}
             </div>
 
