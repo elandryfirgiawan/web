@@ -8,7 +8,7 @@ const projects = [
       summary: 'An online psychological testing platform that takes candidates from registration to scored results.',
       client: 'PT QMB New Energy Materials',
       period: '2026',
-      role: 'Full stack developer, responsible for architecture, frontend, backend, and deployment',
+      role: 'Co-developer on a collaborative project, working across architecture, frontend, backend, and deployment',
       problem: 'QMB needed one place to assess candidates for recruitment and employee development, covering registration, testing, and results.',
       solution: [
         'Built a candidate site where people register or enter a test with an exam token.',

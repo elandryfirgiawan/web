@@ -13,16 +13,16 @@ const AboutPage = () => {
   const timeline = [
     {
       year: 'Jun 2026 – Present',
-      title: 'IT Development',
+      title: 'IT Development (Web Developer & Software Engineer)',
       company: 'Bosowa Education',
-      description: 'I work in IT development at Bosowa Education, the education division of Bosowa Group.',
+      description: 'I develop web applications and software for the units under Bosowa Education, including the PMB student admissions system, SISMIK, and a learning management system (LMS).',
       icon: Briefcase
     },
     {
-      year: 'May 2026 – Present',
-      title: 'Full Stack Web Developer (Part-time, Remote)',
-      company: 'PT QMB New Energy Materials',
-      description: 'I design and build web applications for a nickel processing and new energy materials company in the Indonesia Morowali Industrial Park. My work covers the full cycle: requirements, MySQL database design, Laravel REST APIs, responsive interfaces, and deployment to Ubuntu VPS servers and Vercel.',
+      year: '2026',
+      title: 'Co-Developer, Web-Based Psychological Assessment Platform',
+      company: 'Independent collaborative project',
+      description: 'Working with a friend, I develop a web-based psychological testing platform, QMB Talent Assessment, that takes candidates from registration to scored results. My work covers MySQL database design, Laravel REST APIs, responsive interfaces, and deployment to an Ubuntu VPS and Vercel.',
       icon: Briefcase
     },
     {
