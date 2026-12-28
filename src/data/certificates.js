@@ -13,6 +13,14 @@ const certificates = [
     image: asset('certificates/bnsp-assistant-web-developer-thumb.webp'),
     credentialUrl: asset('certificates/bnsp-assistant-web-developer.webp'),
   },
+  {
+    title: 'JEV: Model yang Memutuskan, Bukan Menulis',
+    issuer: 'Bosowa B-Learning',
+    date: 'Nov 2026',
+    category: 'Professional',
+    image: asset('certificates/bosowa-b-learning-jev-thumb.webp'),
+    credentialUrl: asset('certificates/bosowa-b-learning-jev.webp'),
+  },
 ];
 
 export default certificates;

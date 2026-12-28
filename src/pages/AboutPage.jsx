@@ -12,6 +12,13 @@ import fotoCV from "../assets/image/profile.webp";
 const AboutPage = () => {
   const timeline = [
     {
+      year: 'Jun 2026 – Present',
+      title: 'IT Development',
+      company: 'Bosowa Education',
+      description: 'I work in IT development at Bosowa Education, the education division of Bosowa Group.',
+      icon: Briefcase
+    },
+    {
       year: 'May 2026 – Present',
       title: 'Full Stack Web Developer (Part-time, Remote)',
       company: 'PT QMB New Energy Materials',
